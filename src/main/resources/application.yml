@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: grafana-logging-demo
+  elasticsearch:
+    uris: ${ELASTICSEARCH_URIS:http://localhost:9200}
+
+logging:
+  level:
+    org.example: INFO
